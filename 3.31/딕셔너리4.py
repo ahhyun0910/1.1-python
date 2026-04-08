@@ -1,0 +1,6 @@
+a = dict({'자바': 80, 'php': 90, 'html': 70})
+print(a.keys())
+print(a.values())
+print(a.items())
+print('html' in a)
+print('파이썬' in a)
